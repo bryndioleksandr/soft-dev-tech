@@ -4,6 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
+// fictitious comment for new branch
 namespace Lab4.Patterns.Creational
 {
     public class TaskManager
